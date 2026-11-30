@@ -1,2 +1,5 @@
-# ershad
-Digital visiting card — Ershad [cb:e001b6a1-53b8-4e45-aa2c-b540960cace0]
+# Ershad — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/ershad/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
